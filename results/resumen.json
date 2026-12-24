@@ -1,0 +1,45 @@
+{
+  "umbral_elegido": 0.45,
+  "mejores_parametros": {
+    "modelo__C": 1
+  },
+  "f1_cv_desarrollo": 0.4031609195402299,
+  "f1_validacion_umbral": 0.42857142857142855,
+  "fecha_inicio_validacion": "2024-05-29",
+  "fecha_inicio_test": "2024-12-25",
+  "filas_train": 2390,
+  "filas_test": 806,
+  "positivos_train": 152,
+  "positivos_test": 55,
+  "metricas_train": {
+    "accuracy": 0.7476987447698745,
+    "precision": 0.1906721536351166,
+    "recall": 0.9144736842105263,
+    "f1": 0.3155505107832009,
+    "roc_auc": 0.89353746296035
+  },
+  "metricas_test": {
+    "accuracy": 0.5483870967741935,
+    "precision": 0.12949640287769784,
+    "recall": 0.9818181818181818,
+    "f1": 0.2288135593220339,
+    "roc_auc": 0.8326836944679821
+  },
+  "metricas_test_umbral_050": {
+    "accuracy": 0.5856079404466501,
+    "precision": 0.13577023498694518,
+    "recall": 0.9454545454545454,
+    "f1": 0.2374429223744292,
+    "roc_auc": 0.8326836944679821
+  },
+  "matriz_confusion": [
+    [
+      388,
+      363
+    ],
+    [
+      1,
+      54
+    ]
+  ]
+}
