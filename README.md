@@ -9,10 +9,10 @@ Datos: NOAA Global Summary of the Day (GSOD), seis estaciones, años 2022-2025. 
 2. `src/train.py`: lectura directa desde SQLite, Pipeline Scikit-Learn, GridSearchCV temporal, selección del umbral con validación interna y evaluación en prueba reservada.
 3. `main.py`: orquesta ambas etapas en orden.
 
-## Instalación (Python 3.12 recomendado)
+## Instalación (Python 3.13.18, versión utilizada en el desarrollo
 ```bash
-git clone URL_DEL_REPOSITORIO_PUBLICADO
-cd NOMBRE_DEL_REPOSITORIO
+git clone https://github.com/MilagrosBrucellaria/TrabajoFinal-DataScieceII-BrucellariaMilagros.git
+cd TrabajoFinal-DataScienceII-BrucellariaMilagros
 python -m venv .venv
 # Linux/macOS: source .venv/bin/activate
 # Windows PowerShell: .venv\Scripts\Activate.ps1
